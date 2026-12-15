@@ -4,6 +4,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/msaqibsharif"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:msaqibsharif430@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://play.google.com/store/apps/developer?id=Techinoid+LLC"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play"/></a>
+  <a href="https://apps.apple.com/developer/techinoid-llc/id1868361367"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store"/></a>
 </p>
 
 ---
@@ -28,9 +30,22 @@
 
 ---
 
-### 📲 Products I've built
+### 📲 Products I've worked on
 
-**Lyria** · **VisualAI** · **VidMind** · **Moodusic** · **PosterAI** · **MagicLayers** · **SlideXY** · **AI Book** · **CVSmart** · **VoiceSmart** · **FaceSmart** · **GamerAI**
+Apps I've helped build at Techinoid, all live on Google Play and the App Store:
+
+| App | What it does | Get it |
+|-----|--------------|--------|
+| **Vidmind AI** | Turn ideas into short videos | [Google Play](https://play.google.com/store/apps/details?id=com.app.explainer) · [App Store](https://apps.apple.com/app/vidmind-ai/id6758673746) |
+| **Moodusic** | Make music that fits your mood | [Google Play](https://play.google.com/store/apps/details?id=com.app.musicxy) · [App Store](https://apps.apple.com/app/moodusic/id6757701371) |
+| **Slidexy** | Build presentations in minutes | [Google Play](https://play.google.com/store/apps/details?id=com.app.slidexy) · [App Store](https://apps.apple.com/app/slidexy-ai-presentation-maker/id6758450173) |
+| **Visual AI** | Turn text into infographics and posters | [Google Play](https://play.google.com/store/apps/details?id=com.app.visual_ai) · [App Store](https://apps.apple.com/app/visual-ai-text-to-infographic/id6758620164) |
+| **Poster AI** | Design flyers and posters quickly | [App Store](https://apps.apple.com/app/poster-ai-flyer-maker/id6809806086) |
+| **AiBook** | Create illustrated storybooks and eBooks | [Google Play](https://play.google.com/store/apps/details?id=com.techinoid.aibook) · [App Store](https://apps.apple.com/app/ai-ebook-generator/id6758450471) |
+| **CV Smart** | Build a clean resume without the hassle | [Google Play](https://play.google.com/store/apps/details?id=com.techinoid.cv) · [App Store](https://apps.apple.com/app/cv-smart/id6761718176) |
+| **Smart TTS** | Turn any text into natural-sounding speech | [Google Play](https://play.google.com/store/apps/details?id=com.techinoid.voicesmart) |
+| **TalkAI** | Chat and roleplay with AI characters | [Google Play](https://play.google.com/store/apps/details?id=com.characterai.character_ai) |
+| **GamerX** | A collection of quick mini games | [Google Play](https://play.google.com/store/apps/details?id=com.techinoid.gamerx) |
 
 ---
 
