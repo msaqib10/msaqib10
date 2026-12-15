@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/msaqibsharif"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:msaqibsharif430@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
@@ -42,4 +43,4 @@
 
 ### 📫 Let's talk
 
-If you're working on a SaaS product or a mobile app and need a hand, I'd love to hear about it. Message me on [LinkedIn](https://www.linkedin.com/in/msaqibsharif).
+If you're working on a SaaS product or a mobile app and need a hand, I'd love to hear about it. Email me at **[msaqibsharif430@gmail.com](mailto:msaqibsharif430@gmail.com)** or message me on [LinkedIn](https://www.linkedin.com/in/msaqibsharif).
