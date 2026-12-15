@@ -1,45 +1,22 @@
-<h1 align="center">Hi, I'm Muhammad Saqib 👋</h1>
-<h3 align="center">AI SaaS Application Developer · Flutter Mobile App Developer</h3>
+## Hey, I'm Saqib
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/msaqibsharif"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+**Mobile App Developer · SaaS Application Developer** · Lahore, Pakistan
 
----
+I build mobile apps and SaaS products, and I enjoy the whole journey: shaping the idea, designing the screens, writing the code and getting it into people's hands. A lot of my recent work uses AI under the hood, for things like music, images, video and voice, but the part I enjoy most is making it feel effortless for the person using it.
 
-### 🚀 About me
+### Things I've built
 
-- 🧠 I build **AI SaaS applications**, taking products from idea to production
-- 📱 I also ship cross-platform **mobile apps with Flutter & Dart**: AI generation, voice, vision and music
-- 🌍 Based in **Lahore, Pakistan** (UTC+5) · Open to **remote / freelance** work
+Lyria · VisualAI · VidMind · Moodusic · PosterAI · MagicLayers · SlideXY · AI Book · CVSmart · VoiceSmart · FaceSmart · GamerAI
 
----
+Most of these are closed-source products, but a few of my side projects are public here:
 
-### 🛠️ Tech stack
+- [Lyria](https://github.com/msaqib10/Lyria-AI-Music-Generator): an app that generates music from a prompt
+- [htmlEditor](https://github.com/msaqib10/htmlEditor): a small HTML and CSS renderer
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### Tools I work with
 
----
+Android · iOS · Dart · HTML · CSS · Git
 
-### 📲 AI products I've built
+### Get in touch
 
-**Lyria** · **VisualAI** · **VidMind** · **Moodusic** · **PosterAI** · **MagicLayers** · **SlideXY** · **AI Book** · **CVSmart** · **VoiceSmart** · **FaceSmart** · **GamerAI**
-
----
-
-### 📌 Open-source projects
-
-- **[Lyria – AI Music Generator](https://github.com/msaqib10/Lyria-AI-Music-Generator)**: an AI music generator app built with Flutter
-- **[htmlEditor](https://github.com/msaqib10/htmlEditor)**: an HTML/CSS renderer built with Flutter
-
----
-
-### 📫 Let's work together
-
-I'm available for AI SaaS and Flutter app projects. Reach me on [LinkedIn](https://www.linkedin.com/in/msaqibsharif).
+I'm open to remote and freelance work on mobile apps and SaaS products. The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/msaqibsharif).
